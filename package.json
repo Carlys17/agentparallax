@@ -1,0 +1,46 @@
+{
+  "name": "agentparallax",
+  "version": "1.0.0",
+  "description": "AgentParallax — the discovery layer for onchain AI agents on BNB Smart Chain. Find, compare, and hire autonomous agents across rebalancing, grid trading, yield optimisation, and health factor monitoring.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/api/server.ts",
+    "start": "node dist/api/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "NODE_ENV=test node --test --experimental-strip-types src/**/*.test.ts"
+  },
+  "keywords": [
+    "bnb-chain",
+    "bsc",
+    "ai-agent",
+    "marketplace",
+    "erc-8004",
+    "erc-8183",
+    "x402",
+    "pancakeswap",
+    "build-the-era",
+    "ai-agents",
+    "bnb-chain",
+    "bsc",
+    "marketplace",
+    "erc-8004",
+    "pancakeswap",
+    "build-the-era"
+  ],
+  "author": "Carlys17",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.4.0"
+  },
+  "dependencies": {
+    "@pancakeswap/chains": "^0.9.0",
+    "@pancakeswap/smart-router": "^7.0.0",
+    "@pancakeswap/v3-sdk": "^3.10.1",
+    "express": "^5.2.1",
+    "viem": "^2.56.1"
+  }
+}
